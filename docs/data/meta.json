@@ -1,10 +1,16 @@
 {
-  "last_updated": "2026-12-02 14:19 UTC",
-  "date_from": "2026-12-01",
-  "date_to": "2026-12-01",
+  "last_updated": "2026-12-03 18:38 UTC",
+  "date_from": "2026-12-02",
+  "date_to": "2026-12-02",
   "lead_count": 0,
-  "latest_file": "fmcsa_leads_2026-12-01.csv",
+  "latest_file": "fmcsa_leads_2026-12-02.csv",
   "history": [
+    {
+      "date": "2026-12-02",
+      "file": "fmcsa_leads_2026-12-02.csv",
+      "lead_count": 0,
+      "generated": "2026-12-03 18:38 UTC"
+    },
     {
       "date": "2026-12-01",
       "file": "fmcsa_leads_2026-12-01.csv",
@@ -178,12 +184,6 @@
       "file": "fmcsa_leads_2026-11-02.csv",
       "lead_count": 0,
       "generated": "2026-11-03 22:12 UTC"
-    },
-    {
-      "date": "2026-11-01",
-      "file": "fmcsa_leads_2026-11-01.csv",
-      "lead_count": 0,
-      "generated": "2026-11-02 23:48 UTC"
     }
   ]
 }
